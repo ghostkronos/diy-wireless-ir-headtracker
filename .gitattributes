@@ -1,0 +1,8 @@
+*.stl binary
+*.3mf binary
+*.step -text
+*.png binary
+*.jpg binary
+*.ini -text
+3d-models/source/scripts/viewer_bundle.js linguist-vendored -diff
+docs/3d-viewer.html linguist-generated -diff

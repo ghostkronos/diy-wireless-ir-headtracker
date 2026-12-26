@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Headtracker 3B Önizleme</title>
+<style>
+:root{--bg:#e9ecef;--panel:#fbfcfd;--ink:#1c2329;--mute:#5d6973;--line:#d0d6db;--accent:#6d28d9;--on:#fff;--edge:#1c2329;--com:#b3261e;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#20262b;--panel:#171b1f;--ink:#e8ecef;--mute:#9aa6af;--line:#353e46;--accent:#b794ff;--on:#171b1f;--edge:#0b0d0f;--com:#ff8a75}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;height:100dvh;display:grid;grid-template-columns:minmax(0,1fr) 360px;background:var(--bg);color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,sans-serif}
+#stage{position:relative;overflow:hidden;min-height:0}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.dim{position:absolute;top:0;left:0;padding:2px 7px;border-radius:4px;background:var(--accent);color:var(--on);font-size:13px;font-weight:600;white-space:nowrap;pointer-events:none;font-variant-numeric:tabular-nums}
+.dim.com{background:var(--com)}
+dl{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:0}dd{margin:0;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.note{color:var(--mute);font-size:13px;margin:8px 0}summary{cursor:pointer;padding:6px 0}table{width:100%;border-collapse:collapse;font-size:13.5px}td{padding:3px 0;border-top:1px solid var(--line)}td+td{text-align:right;font-variant-numeric:tabular-nums}
+main{display:grid;grid-template-rows:minmax(0,1fr) auto;min-width:0;min-height:0}
+.views{display:flex;gap:6px;padding:12px 16px}
+button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:7px 12px;min-height:36px;cursor:pointer}
+button:hover{border-color:var(--mute)}button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+aside{background:var(--panel);border-left:1px solid var(--line);padding:20px;overflow:auto}
+h1{font-size:19px;line-height:1.25;margin:0 0 14px}h2{font-size:14px;margin:16px 0 6px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ul{list-style:none;margin:0;padding:0}li label{display:grid;grid-template-columns:auto 14px 1fr auto;gap:9px;align-items:center;padding:5px 0;cursor:pointer}
+li i{width:14px;height:14px;border-radius:3px;border:1px solid var(--line)}li small{color:var(--mute);font-size:12.5px;font-variant-numeric:tabular-nums}
+input{accent-color:var(--accent)}input[type=range]{width:100%;margin:4px 0}input[type=checkbox]{width:17px;height:17px;margin:0}
+.chk{display:flex;gap:9px;align-items:center;padding:6px 0;cursor:pointer}.ends{display:flex;justify-content:space-between;color:var(--mute);font-size:13px}
+#lock{margin:6px 0 0;font-weight:600}
+@media (max-width:760px){body{grid-template-columns:1fr;grid-template-rows:56dvh minmax(0,1fr)}aside{border-left:0;border-top:1px solid var(--line);padding:16px}.views{gap:4px;padding:8px}.views button{flex:1 1 auto;padding:7px 4px;font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+  <div id="stage" role="img" aria-label="3B model, sürükleyerek döndür"></div>
+  <div class="views">
+    <button data-view="iso">Perspektif</button><button data-view="on">Ön</button><button data-view="arka">Arka</button><button data-view="sag">Sağ</button><button data-view="sol">Sol</button><button data-view="ust">Üst</button>
+  </div>
+</main>
+<aside>
+  <h1>IR headtracker ve PS3 Eye adaptörü</h1>
+  <div class="seg"><button data-model="tac" aria-pressed="true">Taç</button><button data-model="tripod" aria-pressed="false">Tripod adaptörü</button></div>
+  <h2>Parçalar</h2>
+  <ul id="parts"></ul>
+  <div id="tacOnly">
+    <h2><label for="explode">Parçalara ayır</label></h2>
+    <input id="explode" type="range" min="0" max="100" value="0">
+    <h2><label for="shutter">Şarj sürgüsü</label></h2>
+    <input id="shutter" type="range" min="0" max="13" step="0.1" value="0">
+    <div class="ends"><span>LED açık</span><span>Şarj</span></div>
+    <p id="lock" aria-live="polite"></p>
+    <h2>Göster</h2>
+    <label class="chk"><input id="com" type="checkbox" checked>Ağırlık merkezi</label>
+    <p class="note" id="comNote" hidden>Ağırlık merkezi yalnız parçalar birleşikken gösterilir.</p>
+    <label class="chk"><input id="inside" type="checkbox">İç bileşenler (gövde saydam)</label>
+    <label class="chk"><input id="dims" type="checkbox" checked>LED ölçüleri (OpenTrack Clip)</label>
+    <label class="chk"><input id="head" type="checkbox">Temsili baş</label>
+    <h2>Ağırlık dengesi (her şey takılıyken)</h2>
+    <dl>
+      <dt>Orta çizgiye göre</dt><dd id="com-x"></dd>
+      <dt>Ön-arka</dt><dd id="com-y"></dd>
+      <dt>Bandın tepesine göre</dt><dd id="com-z"></dd>
+      <dt>Toplam</dt><dd id="com-total"></dd>
+      <dt>Sol kutu / taç / sağ kol</dt><dd id="com-side"></dd>
+    </dl>
+    <p class="note" id="com-range"></p>
+    <details><summary>Ağırlık listesi</summary><table><tbody id="weights"></tbody></table></details>
+  </div>
+</aside>
+<script type="application/json" id="model">__MODEL__</script>
+<script>__SCRIPT__</script>
+</body>
+</html>
