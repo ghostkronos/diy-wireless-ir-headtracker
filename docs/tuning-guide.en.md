@@ -53,6 +53,8 @@ Play 5–10 minutes with each profile. If jitter bothers you, choose 640×480; i
 
 ## 2. Clean up the image
 
+> **Video:** [Using a 3-point IR model with OpenTrack](https://www.youtube.com/watch?v=t2QegldGG4A) (6 min): point size, threshold, filter and curves. It is from 2015, so the filter window looks different, but the logic is the same.
+
 Sit as you do when playing and watch the PointTracker preview.
 
 1. Turn off auto exposure, gain and white balance. **Set Gain to 0.**
@@ -63,6 +65,8 @@ Sit as you do when playing and watch the PointTracker preview.
 **Check:** move your head to the most extreme angles you use. There must always be **exactly three points**. If not, fix the LED frosting, camera position or threshold before going on.
 
 ## 3. Set up the model and your head
+
+> **Video:** [Model position calibration](https://www.youtube.com/watch?v=U-7gnucEIKg) (6 min): how to move your head, and why the camera should sit slightly toward the clip side.
 
 1. Enter the **Model → Clip** dimensions: 43 / 27 / 62 / 74. For your own design, measure the **perpendicular** distances between LED tips.
 2. **Model position → Calibrate:** start, turn slowly left-right and up-down without shifting your head, then stop. Do not copy my values.
@@ -91,6 +95,8 @@ Find the **lowest** values that hide jitter.
 If you need far more than this, the problem is the image. Go back to step 2.
 
 ## 6. Build your curve (Mapping)
+
+> **Video:** [Using the mapping window](https://www.youtube.com/watch?v=u0TBI7SoGkc) (2 min): what the axes mean, and points that soften the centre.
 
 With no points, OpenTrack draws a straight line from zero to the max input and output. That is why my yaw of 90 → 180 runs at **2×**: turning 20° moves the view 40°.
 

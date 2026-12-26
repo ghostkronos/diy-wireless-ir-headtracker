@@ -55,6 +55,8 @@ Varsayılanlar ve aralıklar OpenTrack'in kaynak kodundan alınmıştır; sürü
 
 ## 2. Görüntüyü temizle
 
+> **Yardımcı video (İngilizce):** [3 noktalı IR modelle OpenTrack](https://www.youtube.com/watch?v=t2QegldGG4A) (6 dk): nokta boyutu, threshold, filtre ve eğri. 2015'ten kaldığı için filtre penceresi farklı görünür, mantığı aynıdır.
+
 Oyundaki gibi otur, LED'leri aç ve PointTracker önizlemesine bak.
 
 1. Auto Exposure, Auto Gain ve Auto White Balance'ı kapat. **Gain'i 0 yap.**
@@ -69,6 +71,8 @@ Oyundaki gibi otur, LED'leri aç ve PointTracker önizlemesine bak.
 **Geçti mi?** Başını oyunda kullandığın en uç açılara götür: hep **tam üç nokta** görünmeli. Görünmüyorsa filtreye geçme. LED zımparasını, kameranın yerini ve Threshold'u düzelt.
 
 ## 3. Modeli ve başını tanıt
+
+> **Yardımcı video (İngilizce):** [Model position kalibrasyonu](https://www.youtube.com/watch?v=U-7gnucEIKg) (6 dk): başı nasıl çevireceğini ve kamerayı neden klipsin tarafına kaydırmak gerektiğini gösterir.
 
 1. **Model → Clip** ölçülerini gir: 43 / 27 / 62 / 74. Kendi tasarımını bastıysan LED uçları arasındaki **dik** mesafeleri kumpasla ölç.
 2. **Model position → Calibrate:** Başlat, başını yerinden kaydırmadan yavaşça sağa-sola ve yukarı-aşağı çevir, durdur. Benim 107 / −88 / 32 değerlerimi kopyalama, senin başına uymaz.
@@ -97,6 +101,8 @@ Amaç titremeyi gizleyen **en düşük** değeri bulmak.
 Değerin bu aralıkların çok üstüne çıkıyorsa sorun filtrede değil, görüntüdedir. 2. adıma dön.
 
 ## 6. Eğrini kur (Mapping)
+
+> **Yardımcı video (İngilizce):** [Mapping penceresini kullanma](https://www.youtube.com/watch?v=u0TBI7SoGkc) (2 dk): eksenlerin anlamı ve merkezi yumuşatan noktalar.
 
 Eğri boşken OpenTrack, sıfırdan azami giriş ve çıkışa düz bir çizgi çeker. Bendeki yaw 90 → 180 bu yüzden **2×** çalışır: baş 20° dönünce oyun 40° döner.
 

@@ -50,7 +50,7 @@ Latency figures are estimates and have not been measured with instruments.
 | Developed C-41 negative film leader | The black end, **2 layers** | 1 strip |
 | Printing and hardware | PLA/PETG, 1/4"-20 hex nut, 2.5 mm foam tape, 4 zip ties | 1 set |
 
-On flat-lens (Foxconn) cameras the IR-cut filter is coated onto the lens, so removing it is risky.
+On flat-lens (Foxconn) cameras the IR-cut filter is coated onto the lens. It [can be sanded off](https://www.youtube.com/watch?v=ptKp1YRhF0g), but that is harder and riskier.
 
 ## PS3 Eye modification
 
@@ -145,6 +145,26 @@ PointTracker 1.1 → **Model → Clip**, all values positive:
 At 320×240 the centre jitters once Rotation Smoothing drops below 0.9°. 640×480 needs less filtering, but each frame takes twice as long.
 
 **[OpenTrack tuning guide →](docs/tuning-guide.en.md)** lists every option with its range and default, and walks you through finding your own best values.
+
+## Helpful videos
+
+Videos by other creators for the harder steps.
+
+| Topic | Channel | Length |
+| :-- | :-- | :-: |
+| [PS3 Eye: opening the case](https://www.youtube.com/watch?v=GSLSMJFv-m4) | DelanClip | 5:02 |
+| [PS3 Eye: convex lens modification](https://www.youtube.com/watch?v=TIUhN7LTSf8) | Grass Monkey | 25:51 |
+| [PS3 Eye: flat lens modification](https://www.youtube.com/watch?v=ptKp1YRhF0g) | DelanClip | 8:43 |
+| [Frosting an LED with sandpaper](https://www.youtube.com/watch?v=QzpzEunMxT0) | Food for Dude | 1:23 |
+| [How sanding changes the LED angle](https://www.youtube.com/watch?v=kz-H-ogm8os) | Tomislav Mijic | 0:21 |
+| [Wiring a TP4056](https://www.youtube.com/watch?v=9dXDYr-4kTw) | Just Botond | 4:30 |
+| [OpenTrack: 3-point IR setup](https://www.youtube.com/watch?v=t2QegldGG4A) | oxydanyl | 6:13 |
+| [OpenTrack: calibration](https://www.youtube.com/watch?v=U-7gnucEIKg) | DelanClip | 5:47 |
+| [OpenTrack: mapping curves](https://www.youtube.com/watch?v=u0TBI7SoGkc) | Trackhat | 1:43 |
+
+- The convex lens video fits a floppy disk filter **behind** the lens and stays on the red dot. This build uses two layers of film **in front of** the lens and the blue dot.
+- The LED videos spin the LED in a drill. Sanding by hand is slower but makes it easier to stop before the bond wire.
+- DelanClip, Grass Monkey and Trackhat sell their own head trackers and are not affiliated with this project.
 
 ## Troubleshooting
 

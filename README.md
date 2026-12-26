@@ -23,7 +23,7 @@ Oyun içi test. Görsele tıklayınca YouTube'da açılır.
 | Kare hızı | 320×240 @ 150 FPS veya 640×480 @ 75 FPS | 120 FPS |
 | Pil ömrü | ~6–7,5 saat (hesap) | — |
 
-**İçindekiler:** [Test videosu](#test-videosu) · [Nasıl çalışır](#nasıl-çalışır) · [Malzemeler](#malzemeler) · [Optik](#optik-modifikasyonlar) · [Elektronik](#elektronik) · [3D parçalar](#3d-parçalar) · [OpenTrack](#opentrack-ayarları) · [Sorun giderme](#sorun-giderme)
+**İçindekiler:** [Test videosu](#test-videosu) · [Nasıl çalışır](#nasıl-çalışır) · [Malzemeler](#malzemeler) · [Optik](#optik-modifikasyonlar) · [Elektronik](#elektronik) · [3D parçalar](#3d-parçalar) · [OpenTrack](#opentrack-ayarları) · [Yardımcı videolar](#yardımcı-videolar) · [Sorun giderme](#sorun-giderme)
 
 > [!WARNING]
 > Projede Li-ion pil var. Yalnız koruma devreli (DW01A + 8205A) TP4056 kartı kullanın, pili ters takmayın ve ilk kullanımdan önce [güvenlik kurallarını](#güvenlik-kuralları) okuyun.
@@ -56,7 +56,7 @@ Gecikme değerleri tahminidir, ölçüm cihazıyla doğrulanmamıştır.
 
 **Seçerken dikkat edin**
 
-- **Lens:** Bombeli (çoğunlukla Namtai) lenste IR-cut filtre ayrı bir cam plakadır ve kolay sökülür. Düz (Foxconn) lenste filtre merceğe kaplıdır, sökmesi risklidir.
+- **Lens:** Bombeli (çoğunlukla Namtai) lenste IR-cut filtre ayrı bir cam plakadır ve kolay sökülür. Düz (Foxconn) lenste filtre merceğe kaplıdır. [Zımparayla alınabiliyor](https://www.youtube.com/watch?v=ptKp1YRhF0g) ama daha zor ve risklidir.
 - **Şarj kartı:** Hücrenin kendi koruması yoktur. Kartta DW01A ve 8205A entegreleriyle ayrı `OUT` pedleri bulunmalıdır.
 - **Pil:** Yaylı AA yuvalarda düz başlı piller temassızlık yapabilir. Kutup başlı model alın.
 - **Filtre alternatifi:** 850 nm IR-pass akrilik veya cam filtre de olur. 3,5" disket bandını önermiyoruz: ışığı dağıtır ve az geçirir.
@@ -191,6 +191,24 @@ Bunlar kolların çapraz uzunluğu değil, dik mesafelerdir. Orta LED en gerided
 ### Kendi değerlerini bul
 
 En iyi değerler kişiye, odaya ve oturma mesafesine göre değişir. **[OpenTrack ayar rehberi →](docs/tuning-guide.md)** bütün seçenekleri aralıkları ve varsayılanlarıyla listeler. Görüntüden filtreye, filtreden eğriye adım adım kendi ayarını buldurur, belirtiye göre neyi değiştireceğini söyler.
+
+## Yardımcı videolar
+
+Yapımın zor adımları için başkalarının hazırladığı videolar. Bu rehberden ayrıldıkları yerler ilgili adımda yazıyor.
+
+| Konu | Kanal | Süre |
+| :-- | :-- | :-: |
+| [PS3 Eye: gövdeyi açma](https://www.youtube.com/watch?v=GSLSMJFv-m4) | DelanClip | 5:02 |
+| [PS3 Eye: bombeli lens modifikasyonu](https://www.youtube.com/watch?v=TIUhN7LTSf8) | Grass Monkey | 25:51 |
+| [PS3 Eye: düz lens modifikasyonu](https://www.youtube.com/watch?v=ptKp1YRhF0g) | DelanClip | 8:43 |
+| [LED'i zımparayla matlaştırma](https://www.youtube.com/watch?v=QzpzEunMxT0) | Food for Dude | 1:23 |
+| [Zımparanın LED açısına etkisi](https://www.youtube.com/watch?v=kz-H-ogm8os) | Tomislav Mijic | 0:21 |
+| [TP4056 bağlantısı](https://www.youtube.com/watch?v=9dXDYr-4kTw) | Just Botond | 4:30 |
+| [OpenTrack: 3 noktalı IR kurulumu](https://www.youtube.com/watch?v=t2QegldGG4A) | oxydanyl | 6:13 |
+| [OpenTrack: kalibrasyon](https://www.youtube.com/watch?v=U-7gnucEIKg) | DelanClip | 5:47 |
+| [OpenTrack: eğriler (Mapping)](https://www.youtube.com/watch?v=u0TBI7SoGkc) | Trackhat | 1:43 |
+
+Anlatımlar İngilizcedir. YouTube'da altyazıyı açıp **Ayarlar → Altyazılar → Otomatik çevir → Türkçe** seçebilirsiniz (altyazısı olan videolarda). DelanClip, Grass Monkey ve Trackhat kendi kafa takip ürünlerini satar; bu projeyle bağlantıları yoktur.
 
 ## Sorun giderme
 

@@ -52,6 +52,8 @@ Hepsinde "elephant foot" telafisi 0.15–0.2 mm açık olsun; geçmelerin sıkı
 
 ## 2. Bağlantı şeması
 
+> **Yardımcı video (İngilizce):** [TP4056'yı bağlama](https://www.youtube.com/watch?v=9dXDYr-4kTw) (5 dk): B ve OUT pedleri, pili lehimleme, şarj ışıklarının anlamı.
+
 ```
 14500 (AA yuvası)  +/-  ->  TP4056 B+ / B-
 TP4056 OUT+  ->  anahtar orta bacak;  anahtar uç bacak  ->  taç kablosu (+)
@@ -75,7 +77,15 @@ bunun tersini yapar, çünkü lensin arkasındaki IR-cut camı kızılötesini k
 **Gerekenler:** küçük tornavida, maket bıçağı, C-41 banyolu renkli negatif filmin siyah ucu, makas, bant.
 
 **Başlamadan önce lense bak.** Bombeli (çoğunlukla Namtai) lenste filtre ayrı bir cam plakadır ve
-sökülür. Düz (Foxconn) lenste filtre merceğe kaplıdır; sökmeye çalışma, merceği bozarsın.
+sökülür. Düz (Foxconn) lenste filtre merceğe kaplıdır, aşağıdaki adımlar onda işe yaramaz. Kaplamayı
+zımparayla almak gerekir; bu daha zordur ve merceği bozabilir.
+
+> **Yardımcı videolar (İngilizce)**
+> - [Gövdeyi açma](https://www.youtube.com/watch?v=GSLSMJFv-m4) (5 dk): vidalar, ayak, anakart ve lensin sökülmesi. İki lens tipinde de aynıdır.
+> - [Bombeli lensin baştan sona modifikasyonu](https://www.youtube.com/watch?v=TIUhN7LTSf8) (26 dk): IR-cut camını sökme, filtre takma, toplama.
+>   Videoda disket filtresi lensin **arkasına** takılıyor ve lens kırmızı noktada kalıyor. Burada iki kat film lensin
+>   **önünde**, lens mavi noktada.
+> - [Düz lensin modifikasyonu](https://www.youtube.com/watch?v=ptKp1YRhF0g) (9 dk): kaplamayı 1500, 2000 ve 2500 kumla alma.
 
 ### Gövdeyi aç ve IR-cut camını çıkar
 
@@ -112,6 +122,13 @@ VTE1291-1H'nin ışını ±12° ile dardır; baş dönünce kamera LED'i göreme
 matlaştırmak ışığı geniş açıya yayar. **Bunu LED'leri kola takmadan ve lehimlemeden önce yap.**
 
 **Gerekenler:** 400–600 kum ve 600–800 kum zımpara, düz bir yüzey, toz maskesi. Yedek LED bulundur.
+
+> **Yardımcı videolar**
+> - [Şeffaf LED'i zımparayla matlaştırma](https://www.youtube.com/watch?v=QzpzEunMxT0) (1 dk)
+> - [Zımparanın ışık açısına etkisi](https://www.youtube.com/shorts/kz-H-ogm8os) (21 sn): farklı kumların karşılaştırması
+>
+> İkisinde de LED matkapla döndürülüyor. Elle yapmak daha yavaştır ama tele fazla yaklaşmayı önler. Matkap
+> kullanırsan düşük devirde çalış ve sık sık dur.
 
 1. **Sınırı belirle.** LED'e yandan bak: içteki metal çanağı ve ince altın teli bul. Zımpara bunlara
    **en az 1–1,5 mm** kala durmalı. Tele değerse LED bozulur.
