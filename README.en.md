@@ -10,6 +10,12 @@ A wireless 6-DOF infrared head tracking headband for sim games, plus a tripod ad
 | :-: | :-: | :-: |
 | <img src="docs/build-photos/rear.jpg" width="280" alt="Headband and left box"> | <img src="docs/build-photos/battery-box-inside.jpg" width="280" alt="Battery, TP4056 and wiring"> | <img src="3d-models/previews/assembly.png" width="280" alt="Assembled 3D model"> |
 
+## Demo video
+
+[![Watch the demo on YouTube](docs/demo-video.jpg)](https://youtu.be/7P5NgwGz_m0)
+
+In-game test. Click the image to watch on YouTube.
+
 | | This project | TrackIR 5 |
 | :-- | :-- | :-- |
 | Approximate cost (Türkiye) | **~1,700 TL** | ~7,000–8,500 TL |

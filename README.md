@@ -10,6 +10,12 @@ Simülasyon oyunları için kablosuz, 6 serbestlik dereceli (6-DOF) kızılötes
 | :-: | :-: | :-: |
 | <img src="docs/build-photos/rear.jpg" width="280" alt="Taç ve sol kutu"> | <img src="docs/build-photos/battery-box-inside.jpg" width="280" alt="Pil, TP4056 ve kablolar"> | <img src="3d-models/previews/assembly.png" width="280" alt="Montajlı 3D model"> |
 
+## Test videosu
+
+[![Test videosunu YouTube'da izle](docs/demo-video.jpg)](https://youtu.be/7P5NgwGz_m0)
+
+Oyun içi test. Görsele tıklayınca YouTube'da açılır.
+
 | | Bu proje | TrackIR 5 |
 | :-- | :-- | :-- |
 | Yaklaşık maliyet | **~1.700 TL** | ~7.000–8.500 TL |
@@ -17,7 +23,7 @@ Simülasyon oyunları için kablosuz, 6 serbestlik dereceli (6-DOF) kızılötes
 | Kare hızı | 320×240 @ 150 FPS veya 640×480 @ 75 FPS | 120 FPS |
 | Pil ömrü | ~6–7,5 saat (hesap) | — |
 
-**İçindekiler:** [Nasıl çalışır](#nasıl-çalışır) · [Malzemeler](#malzemeler) · [Optik](#optik-modifikasyonlar) · [Elektronik](#elektronik) · [3D parçalar](#3d-parçalar) · [OpenTrack](#opentrack-ayarları) · [Sorun giderme](#sorun-giderme)
+**İçindekiler:** [Test videosu](#test-videosu) · [Nasıl çalışır](#nasıl-çalışır) · [Malzemeler](#malzemeler) · [Optik](#optik-modifikasyonlar) · [Elektronik](#elektronik) · [3D parçalar](#3d-parçalar) · [OpenTrack](#opentrack-ayarları) · [Sorun giderme](#sorun-giderme)
 
 > [!WARNING]
 > Projede Li-ion pil var. Yalnız koruma devreli (DW01A + 8205A) TP4056 kartı kullanın, pili ters takmayın ve ilk kullanımdan önce [güvenlik kurallarını](#güvenlik-kuralları) okuyun.
