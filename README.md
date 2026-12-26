@@ -18,7 +18,7 @@ Oyun içi test. Görsele tıklayınca YouTube'da açılır.
 
 | | Bu proje | TrackIR 5 |
 | :-- | :-- | :-- |
-| Yaklaşık maliyet | **~1.300 TL** (yedeksiz), ~1.600 TL (yedeklerle) | ~7.000–8.500 TL |
+| Yaklaşık maliyet | **~1.450 TL** (yedeksiz), ~1.700 TL (yedeklerle) | ~7.000–8.500 TL |
 | Kafadaki bağlantı | Kablosuz, 14500 Li-ion pil | Kablolu |
 | Kare hızı | 320×240 @ 150 FPS veya 640×480 @ 75 FPS | 120 FPS |
 | Pil ömrü | ~6–7,5 saat (hesap) | — |
@@ -51,11 +51,14 @@ Gecikme değerleri tahminidir, ölçüm cihazıyla doğrulanmamıştır.
 | **56 Ω 1/4 W direnç** | Her LED'e bir tane | 3 | |
 | **Kablo ve makaron** | 26–28 AWG veya jumper kablo; 2 ve 2,5 mm makaron | 1 set | Elektronik toplamı ~419 TL |
 | **C-41 negatif film ucu** | Banyo edilmiş renkli filmin siyah ucu, **2 kat** | 1 şerit | 0–100 TL |
-| **Baskı ve bağlantı** | PLA/PETG, 1/4"-20 altıgen somun, 2,5 mm sünger bant, 4 kablo bağı | 1 set | — |
-| **Toplam, yedeklerle** | Gerçekte ödenen | | **~1.530–1.630 TL** |
-| **Toplam, yedeksiz** | Yalnız cihaza giren 3 LED | | **~1.275–1.375 TL** |
+| **3D baskı** | 7 parça, ~110 g PLA/PETG (fire dahil) | 1 set | ~100–120 TL (tahmini) |
+| **Bağlantı malzemesi** | 1/4"-20 altıgen somun, 2,5 mm sünger bant, 4 kablo bağı | 1 set | — |
+| **Toplam, yedeklerle** | 6 LED ve yedek anahtarla | | **~1.630–1.750 TL** |
+| **Toplam, yedeksiz** | Yalnız cihaza giren 3 LED | | **~1.375–1.495 TL** |
 
-Yedeksiz toplamda 6'lı LED paketinin yarısı (~256 TL) sayılmıştır. Yedek anahtar ve artan dirençler elektronik toplamının içindedir, ayrıca düşülmemiştir. LED'leri 3 adet alırsanız kargo yarıya inmeyeceği için biraz daha fazla tutabilir. Filament, somun, sünger ve kablo bağı dahil değildir.
+Yedeksiz toplamda 6'lı LED paketinin yarısı (~256 TL) sayılmıştır. Yedek anahtar ve artan dirençler elektronik toplamının içindedir, ayrıca düşülmemiştir. LED'leri 3 adet alırsanız kargo yarıya inmeyeceği için biraz daha fazla tutabilir. Somun, sünger ve kablo bağı dahil değildir.
+
+3D baskı tutarı yalnız malzemedir: STL hacminden hesaplanan gram, kilosu 900–1.100 TL'lik PETG ile çarpılmıştır. Baskıyı bir servise yaptırırsanız işçilik eklenir ve daha fazla tutar.
 
 **Seçerken dikkat edin**
 
