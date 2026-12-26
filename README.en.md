@@ -18,7 +18,7 @@ In-game test. Click the image to watch on YouTube.
 
 | | This project | TrackIR 5 |
 | :-- | :-- | :-- |
-| Approximate cost (Türkiye) | **~1,700 TL** | ~7,000–8,500 TL |
+| Approximate cost (Türkiye) | **~1,300 TL** without spares, ~1,600 TL with spares | ~7,000–8,500 TL |
 | On your head | Wireless, 14500 Li-ion cell | Wired |
 | Frame rate | 320×240 @ 150 FPS or 640×480 @ 75 FPS | 120 FPS |
 | Battery life | ~6–7.5 h (calculated) | — |

@@ -18,7 +18,7 @@ Oyun içi test. Görsele tıklayınca YouTube'da açılır.
 
 | | Bu proje | TrackIR 5 |
 | :-- | :-- | :-- |
-| Yaklaşık maliyet | **~1.700 TL** | ~7.000–8.500 TL |
+| Yaklaşık maliyet | **~1.300 TL** (yedeksiz), ~1.600 TL (yedeklerle) | ~7.000–8.500 TL |
 | Kafadaki bağlantı | Kablosuz, 14500 Li-ion pil | Kablolu |
 | Kare hızı | 320×240 @ 150 FPS veya 640×480 @ 75 FPS | 120 FPS |
 | Pil ömrü | ~6–7,5 saat (hesap) | — |
@@ -42,7 +42,7 @@ Gecikme değerleri tahminidir, ölçüm cihazıyla doğrulanmamıştır.
 
 | Bileşen | Özellik | Adet | Yaklaşık maliyet |
 | :-- | :-- | :-: | :-: |
-| **Sony PS3 Eye (SLEH-00448)** | Namtai üretimi, **bombeli** lensli | 1 | ~690 TL |
+| **Sony PS3 Eye (SLEH-00448)** | Namtai üretimi, **bombeli** lensli | 1 | ~600 TL |
 | **Excelitas VTE1291-1H IR LED** | 880 nm, 5 mm, V<sub>f</sub> 1,5 V, en çok 100 mA, ±12° | 3 (+3 yedek) | ~512 TL (6'lı + kargo) |
 | **Supex 14500-900 Li-ion** | 3,7 V, 900 mAh, kutup başlı, Ø14 × 50,5 mm | 1 | ↓ |
 | **Tekli AA pil yuvası** | Kablolu, yaylı, ~58 × 17 × 16 mm | 1 | |
@@ -52,7 +52,10 @@ Gecikme değerleri tahminidir, ölçüm cihazıyla doğrulanmamıştır.
 | **Kablo ve makaron** | 26–28 AWG veya jumper kablo; 2 ve 2,5 mm makaron | 1 set | Elektronik toplamı ~419 TL |
 | **C-41 negatif film ucu** | Banyo edilmiş renkli filmin siyah ucu, **2 kat** | 1 şerit | 0–100 TL |
 | **Baskı ve bağlantı** | PLA/PETG, 1/4"-20 altıgen somun, 2,5 mm sünger bant, 4 kablo bağı | 1 set | — |
-| **Toplam** | | | **~1.650–1.750 TL** |
+| **Toplam, yedeklerle** | Gerçekte ödenen | | **~1.530–1.630 TL** |
+| **Toplam, yedeksiz** | Yalnız cihaza giren 3 LED | | **~1.275–1.375 TL** |
+
+Yedeksiz toplamda 6'lı LED paketinin yarısı (~256 TL) sayılmıştır. Yedek anahtar ve artan dirençler elektronik toplamının içindedir, ayrıca düşülmemiştir. LED'leri 3 adet alırsanız kargo yarıya inmeyeceği için biraz daha fazla tutabilir. Filament, somun, sünger ve kablo bağı dahil değildir.
 
 **Seçerken dikkat edin**
 
