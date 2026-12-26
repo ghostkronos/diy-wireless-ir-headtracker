@@ -14,7 +14,7 @@ A wireless 6-DOF infrared head tracking headband for sim games, plus a tripod ad
 | :-- | :-- | :-- |
 | Approximate cost (Türkiye) | **~1,700 TL** | ~7,000–8,500 TL |
 | On your head | Wireless, 14500 Li-ion cell | Wired |
-| Frame rate | 640×480 @ 75 FPS or 320×240 @ 150 FPS | 120 FPS |
+| Frame rate | 320×240 @ 150 FPS or 640×480 @ 75 FPS | 120 FPS |
 | Battery life | ~6–7.5 h (calculated) | — |
 
 > [!WARNING]
@@ -122,21 +122,29 @@ PointTracker 1.1 → **Model → Clip**, all values positive:
 | Top-Mid | **43 mm** | **27 mm** |
 | Mid-Bottom | **62 mm** | **74 mm** |
 
-| Profile value | [640×480 @ 75](opentrack-profiles/pointtracker-640x480-75fps.ini) **(recommended)** | [320×240 @ 150](opentrack-profiles/pointtracker-320x240-150fps.ini) |
-| :-- | :-: | :-: |
-| Diagonal FOV | 56° | 56° |
-| Gain / Exposure (0–255) | 0 / 70 | 0 / 120 |
-| Threshold (automatic off) | 120 | 120 |
-| Rotation Smoothing / Deadzone | 0.40° / 0.03° | 0.90° / 0.01° |
-| Position Smoothing / Deadzone | 0.70 / 0.05 mm | 0.50 / 0.05 mm |
+**I use 320×240 @ 150 FPS.** That profile is a copy of my own OpenTrack `user.ini`.
 
-At 320×240 the centre jitters once Rotation Smoothing drops below 0.9°, while 640×480 needs far less filtering. The mapping curves in the profiles are empty (1:1). A good yaw starting point is 0→0°, 2→2°, 15→65°, 25→120–140°. The centre key is `Home`.
+| Setting | [**My setup**](opentrack-profiles/pointtracker-320x240-150fps.ini) | [Alternative](opentrack-profiles/pointtracker-640x480-75fps.ini) |
+| :-- | :-: | :-: |
+| Resolution and FPS | **320×240 @ 150** | 640×480 @ 75 |
+| Diagonal FOV | 56° | 56° |
+| Exposure / Gain | 120 / 0 | 70 / 0 |
+| Threshold (automatic off) | 120 | 120 |
+| Min / Max size | 2 / 50 px | 3 / 20 px |
+| Rotation Smoothing / Deadzone | 0.90° / 0.01° | 0.40° / 0.03° |
+| Position Smoothing / Deadzone | 0.50 / 0.05 mm | 0.70 / 0.05 mm |
+| Yaw / Pitch curve | Linear, 2× | Linear, 1× |
+| Center key | `Home` | `Home` |
+
+At 320×240 the centre jitters once Rotation Smoothing drops below 0.9°. 640×480 needs less filtering, but each frame takes twice as long.
+
+**[OpenTrack tuning guide →](docs/tuning-guide.en.md)** lists every option with its range and default, and walks you through finding your own best values.
 
 ## Troubleshooting
 
 | Symptom | Fix |
 | :-- | :-- |
-| Jitter when looking straight ahead | Use 640×480 @ 75 FPS, blue dot lens position, Gain 0, automatic threshold off, and a flatter curve from 0–2°. |
+| Jitter when looking straight ahead | Gain 0, automatic threshold off, lens on the blue dot. If it persists, [tune the filter](docs/tuning-guide.en.md#5-tune-the-filter-accela) or switch to 640×480 @ 75 FPS. |
 | Cockpit shifts or jumps when you turn | Check the LED dimensions (43 / 27 / 62 / 74) and repeat Model Position → Calibrate. |
 | Tracking drops at large angles | Check that the LED ends are flat and frosted, move the camera slightly **right** of centre, and lower the threshold by 15–20. |
 | LEDs do not light | Check with a phone's front camera first, then LED polarity (long leg +), switch pins and parallel wiring. After a cell swap, plug in USB-C for a few seconds to wake the protection circuit. |

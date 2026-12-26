@@ -14,7 +14,7 @@ Simülasyon oyunları için kablosuz, 6 serbestlik dereceli (6-DOF) kızılötes
 | :-- | :-- | :-- |
 | Yaklaşık maliyet | **~1.700 TL** | ~7.000–8.500 TL |
 | Kafadaki bağlantı | Kablosuz, 14500 Li-ion pil | Kablolu |
-| Kare hızı | 640×480 @ 75 FPS veya 320×240 @ 150 FPS | 120 FPS |
+| Kare hızı | 320×240 @ 150 FPS veya 640×480 @ 75 FPS | 120 FPS |
 | Pil ömrü | ~6–7,5 saat (hesap) | — |
 
 **İçindekiler:** [Nasıl çalışır](#nasıl-çalışır) · [Malzemeler](#malzemeler) · [Optik](#optik-modifikasyonlar) · [Elektronik](#elektronik) · [3D parçalar](#3d-parçalar) · [OpenTrack](#opentrack-ayarları) · [Sorun giderme](#sorun-giderme)
@@ -162,57 +162,35 @@ PointTracker 1.1 → **Model → Clip**. Hepsi pozitif girilir.
 
 Bunlar kolların çapraz uzunluğu değil, dik mesafelerdir. Orta LED en geridedir, üst ve alt LED kameraya daha yakındır.
 
-### Hangi mod?
+### Ayarlar
 
-| | 640×480 @ 75 FPS **(önerilen)** | 320×240 @ 150 FPS |
+**Kendi kullandığım ayar 320×240 @ 150 FPS'tir.** Repodaki [`pointtracker-320x240-150fps.ini`](opentrack-profiles/pointtracker-320x240-150fps.ini), OpenTrack'teki `user.ini` dosyamın kendisidir. Daha az filtre isteyenler için [`pointtracker-640x480-75fps.ini`](opentrack-profiles/pointtracker-640x480-75fps.ini) de var.
+
+| Ayar | **Kendi ayarım** | Alternatif |
 | :-- | :-: | :-: |
-| Kare süresi | 13,3 ms | 6,7 ms |
-| Tahmini toplam gecikme | ~18–25 ms | ~18–25 ms (hızlı), ~38–58 ms (yavaş hareket) |
-| Profil | [`640x480-75fps.ini`](opentrack-profiles/pointtracker-640x480-75fps.ini) | [`320x240-150fps.ini`](opentrack-profiles/pointtracker-320x240-150fps.ini) |
-
-320×240'ta piksel az olduğu için Rotation Smoothing 0,9° altına inince merkezde titreme görüldü. 640×480'de çok daha düşük filtre yeterli oluyor.
-
-### Kamera, nokta ve filtre değerleri
-
-"Profil" sütunu dosyalardaki değerdir, parantez içi ise denenebilecek aralıktır.
-
-| Ayar | 640×480 profili | 320×240 profili |
-| :-- | :-: | :-: |
+| Çözünürlük ve FPS | **320×240 @ 150** | 640×480 @ 75 |
+| Kare süresi | 6,7 ms | 13,3 ms |
+| Tahmini toplam gecikme | ~18–25 ms (hızlı), ~38–58 ms (yavaş hareket) | ~18–25 ms |
 | Diagonal FOV | 56° | 56° |
-| Gain | 0 | 0 |
-| Exposure (0–255) | 70 | 120 |
-| Automatic threshold | Kapalı | Kapalı |
-| Threshold | 120 (100–160) | 120 (100–160) |
-| Min / Max nokta çapı | 3 / 20 px | 2 px / (12 px) |
-| Rotation Smoothing | 0,40° (0,35–0,50) | 0,90° (0,85–0,95) |
-| Rotation Deadzone | 0,03° (0,03–0,05) | 0,01° (0,01–0,10) |
-| Position Smoothing | 0,70 mm (0,60–1,00) | 0,50 mm (0,50–0,80) |
-| Position Deadzone | 0,05 mm (0,05–0,10) | 0,05 mm (0,05–0,10) |
+| Exposure / Gain | 120 / 0 | 70 / 0 |
+| Threshold (otomatik kapalı) | 120 | 120 |
+| Min / Max size | 2 / 50 px | 3 / 20 px |
+| Rotation Smoothing / Deadzone | 0,90° / 0,01° | 0,40° / 0,03° |
+| Position Smoothing / Deadzone | 0,50 / 0,05 mm | 0,70 / 0,05 mm |
+| Yaw / Pitch eğrisi | Doğrusal, 2× | Doğrusal, 1× |
+| Center tuşu | `Home` | `Home` |
 
-- Sürücüde Auto Exposure, Auto Gain ve Auto White Balance **kapalı** olsun.
-- Exposure'ı arka plan siyah, LED'ler 5–8 piksellik net daireler olacak şekilde ayarlayın.
-- Automatic threshold açıkken kenar pikselleri her karede değişir ve titreme yapar.
+320×240'ta piksel az olduğu için Rotation Smoothing 0,9° altına inince merkezde titreme görüldü. 640×480 daha düşük filtreyle yetinir, ama kare süresi iki kattır.
 
-### Eğriler ve kısayollar
+### Kendi değerlerini bul
 
-Profillerdeki eğriler boştur, yani 1:1 çalışır. Başlangıç için önerilen değerler:
-
-| Eksen | Noktalar (baş → oyun) |
-| :-- | :-- |
-| Yaw | 0→0°, 2→2°, 15→65°, 25→120–140° |
-| Pitch | 0→0°, 2→2°, 15→50°, 25→85° (MSFS'te alt paneller için Asymmetric mapping) |
-| Roll | 15→8–10°, yarışta kapatılabilir |
-| X / Y / Z | 10 cm → 15–20 cm, doğrusal |
-
-- **Ortalama tuşu:** profillerde `Home`. İsterseniz `F12` veya bir direksiyon tuşu atayın.
-- **Centering method:** `Point`
-- **Relative translation** kapalı, **Neck** 0 cm. Model Position kalibrasyonu yeterlidir.
+En iyi değerler kişiye, odaya ve oturma mesafesine göre değişir. **[OpenTrack ayar rehberi →](docs/tuning-guide.md)** bütün seçenekleri aralıkları ve varsayılanlarıyla listeler. Görüntüden filtreye, filtreden eğriye adım adım kendi ayarını buldurur, belirtiye göre neyi değiştireceğini söyler.
 
 ## Sorun giderme
 
 | Belirti | Çözüm |
 | :-- | :-- |
-| Düz bakarken titreme | 640×480 @ 75 FPS'e geçin, lens mavi noktada mı bakın, Gain'i 0 yapın, Automatic threshold'u kapatın, eğrinin 0–2° kısmını yatıklaştırın. |
+| Düz bakarken titreme | Gain'i 0 yapın, Automatic threshold'u kapatın, lens mavi noktada mı bakın. Sürerse [filtreyi ayarlayın](docs/tuning-guide.md#5-filtreyi-ayarla-accela) veya 640×480 @ 75 FPS'e geçin. |
 | Başı çevirince kokpit kayıyor veya zıplıyor | LED ölçülerinin 43 / 27 / 62 / 74 olduğunu kontrol edin, Model Position → Calibrate'i tekrarlayın. |
 | Başı çok çevirince takip kopuyor | LED uçları düz ve mat mı bakın. Kamerayı monitörün ortasından biraz **sağa** alın. Threshold'u 15–20 düşürün. |
 | LED'ler yanmıyor | Önce telefonun ön kamerasıyla bakın. Sonra LED yönünü (uzun bacak +), anahtarın orta ve yan bacağını, bağlantının paralel olduğunu kontrol edin. Pil değiştiyse Type-C'yi birkaç saniye takıp çıkarın, koruma devresi uyanır. |
@@ -226,6 +204,7 @@ Profillerdeki eğriler boştur, yani 1:1 çalışır. Başlangıç için öneril
 │   └── source/               Parametrik model (build123d)
 ├── docs/
 │   ├── build-guide.md        Baskı, PS3 Eye, LED zımparalama, montaj
+│   ├── tuning-guide.md       OpenTrack ayar rehberi
 │   ├── wiring-diagram.svg    Bağlantı şeması
 │   ├── 3d-viewer.html        Döndürülebilir önizleme
 │   └── build-photos/
