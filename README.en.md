@@ -10,6 +10,12 @@ A wireless 6-DOF infrared head tracking headband for sim games, plus a tripod ad
 | :-: | :-: | :-: |
 | <img src="docs/build-photos/rear.jpg" width="280" alt="Headband and left box"> | <img src="docs/build-photos/battery-box-inside.jpg" width="280" alt="Battery, TP4056 and wiring"> | <img src="3d-models/previews/assembly.png" width="280" alt="Assembled 3D model"> |
 
+## 3D preview
+
+[![Inspect the model in 3D in your browser](docs/3d-viewer.png)](https://htmlpreview.github.io/?https://github.com/ghostkronos/diy-wireless-ir-headtracker/blob/main/docs/3d-viewer.html)
+
+**[Open the model in your browser](https://htmlpreview.github.io/?https://github.com/ghostkronos/diy-wireless-ir-headtracker/blob/main/docs/3d-viewer.html)** or click the image. Drag to rotate, pull the parts apart ("Parçalara ayır"), move the charge slider ("Şarj sürgüsü") and show the internals ("İç bileşenler"). The viewer's labels are in Turkish. It is about 4 MB, so it may take a few seconds to load.
+
 ## Demo video
 
 [![Watch the demo on YouTube](docs/demo-video.jpg)](https://youtu.be/7P5NgwGz_m0)
@@ -108,7 +114,7 @@ The LEDs are wired in **parallel**, each with its own resistor. Three in series 
 0.4 mm nozzle, 0.2 mm layers, one of each. **No supports, and do not rotate the parts.** The same parts are available as [STL](3d-models/stl), [3MF](3d-models/3mf) and [STEP](3d-models/step).
 
 - [Print and assembly guide](docs/build-guide.md) (Turkish)
-- [Interactive 3D viewer](docs/3d-viewer.html): download it and open it in a browser, works offline (Turkish)
+- [Interactive 3D viewer](https://htmlpreview.github.io/?https://github.com/ghostkronos/diy-wireless-ir-headtracker/blob/main/docs/3d-viewer.html) (Turkish): opens in your browser. For offline use, download the [HTML file](docs/3d-viewer.html).
 - [Parametric source](3d-models/source): build123d (Python). Change `BAND_INNER_WIDTH` if the band is too tight or too loose.
 
 Calculated weight is about 99 g (left ~54 g, band ~29 g, right ~16 g). The centre of mass sits about 37 mm left of centre.

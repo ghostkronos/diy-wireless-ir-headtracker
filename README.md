@@ -10,6 +10,12 @@ Simülasyon oyunları için kablosuz, 6 serbestlik dereceli (6-DOF) kızılötes
 | :-: | :-: | :-: |
 | <img src="docs/build-photos/rear.jpg" width="280" alt="Taç ve sol kutu"> | <img src="docs/build-photos/battery-box-inside.jpg" width="280" alt="Pil, TP4056 ve kablolar"> | <img src="3d-models/previews/assembly.png" width="280" alt="Montajlı 3D model"> |
 
+## 3D önizleme
+
+[![Modeli tarayıcıda 3D incele](docs/3d-viewer.png)](https://htmlpreview.github.io/?https://github.com/ghostkronos/diy-wireless-ir-headtracker/blob/main/docs/3d-viewer.html)
+
+**[Modeli tarayıcıda aç](https://htmlpreview.github.io/?https://github.com/ghostkronos/diy-wireless-ir-headtracker/blob/main/docs/3d-viewer.html)** ya da görsele tıklayın. Sürükleyerek döndürebilir, parçalara ayırabilir, şarj sürgüsünü hareket ettirebilir ve iç bileşenleri görebilirsiniz. Dosya yaklaşık 4 MB'tır, açılması birkaç saniye sürebilir.
+
 ## Test videosu
 
 [![Test videosunu YouTube'da izle](docs/demo-video.jpg)](https://youtu.be/7P5NgwGz_m0)
@@ -23,7 +29,7 @@ Oyun içi test. Görsele tıklayınca YouTube'da açılır.
 | Kare hızı | 320×240 @ 150 FPS veya 640×480 @ 75 FPS | 120 FPS |
 | Pil ömrü | ~6–7,5 saat (hesap) | — |
 
-**İçindekiler:** [Test videosu](#test-videosu) · [Nasıl çalışır](#nasıl-çalışır) · [Malzemeler](#malzemeler) · [Optik](#optik-modifikasyonlar) · [Elektronik](#elektronik) · [3D parçalar](#3d-parçalar) · [OpenTrack](#opentrack-ayarları) · [Yardımcı videolar](#yardımcı-videolar) · [Sorun giderme](#sorun-giderme)
+**İçindekiler:** [3D önizleme](#3d-önizleme) · [Test videosu](#test-videosu) · [Nasıl çalışır](#nasıl-çalışır) · [Malzemeler](#malzemeler) · [Optik](#optik-modifikasyonlar) · [Elektronik](#elektronik) · [3D parçalar](#3d-parçalar) · [OpenTrack](#opentrack-ayarları) · [Yardımcı videolar](#yardımcı-videolar) · [Sorun giderme](#sorun-giderme)
 
 > [!WARNING]
 > Projede Li-ion pil var. Yalnız koruma devreli (DW01A + 8205A) TP4056 kartı kullanın, pili ters takmayın ve ilk kullanımdan önce [güvenlik kurallarını](#güvenlik-kuralları) okuyun.
@@ -141,7 +147,7 @@ DW01A yalnız son emniyettir: aşırı deşarjda tipik olarak 2,4 V civarında k
 0,4 mm nozul, 0,2 mm katman. Her parçadan 1 adet basılır, **destek gerekmez ve parçaları döndürmeyin**. Aynı parçalar [STL](3d-models/stl), [3MF](3d-models/3mf) ve [STEP](3d-models/step) olarak var, birini kullanın.
 
 - **[Baskı ve montaj kılavuzu](docs/build-guide.md):** ölçüler, deneme baskıları, PS3 Eye modifikasyonu, LED zımparalama, adım adım montaj
-- **[Döndürülebilir 3D önizleme](docs/3d-viewer.html):** dosyayı indirip tarayıcıda açın, internetsiz çalışır
+- **[Döndürülebilir 3D önizleme](https://htmlpreview.github.io/?https://github.com/ghostkronos/diy-wireless-ir-headtracker/blob/main/docs/3d-viewer.html):** tarayıcıda açılır. İnternetsiz kullanmak için [HTML dosyasını](docs/3d-viewer.html) indirin.
 - **[Parametrik kaynak](3d-models/source):** build123d (Python). Taç dar ya da geniş gelirse `BAND_INNER_WIDTH` değerini değiştirin.
 
 ### Ağırlık
