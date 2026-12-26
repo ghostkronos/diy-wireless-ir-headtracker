@@ -141,6 +141,10 @@ Düzen: kart altta yatık, pil üstünde, anahtar arkada. Önce kabloları lehim
    uç arkaya (porta yakın)** gelsin. Siyah kablo yuvanın altındaki boşluktan arkaya döner.
 ![Kutunun içi: pil, TP4056 ve kablolar](build-photos/battery-box-inside.jpg)
 
+> **Dikkat:** Fotoğraftaki yapımda pil yuvası ters yöndedir, pilin **−** ucu porta yakındır. Tasarımda ve
+> kapağın iç yüzündeki işaretlerde ise **+** ucu porta yakındır. Yuvayı fotoğraftaki gibi takarsan
+> kapaktaki işaretlere uyma, pili yuvanın kendi +/− yönüne göre tak.
+
 6. Kapağı arkadan öne sür; sonunda küçük çıkıntıya oturur. İç yüzündeki + ve - pilin yönünü gösterir.
 
 ### Pili değiştirme
