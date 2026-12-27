@@ -152,7 +152,7 @@ The LEDs are wired in **parallel**, each with its own resistor. Three in series 
 ### Safety rules
 
 1. **Solder with the cell removed.** The flat contact is positive (`B+`), the spring is negative (`B-`). Reversed polarity destroys the TP4056.
-2. **Check the charge current.** TP4056 boards usually ship set to 1 A (R<sub>prog</sub> 1.2 kΩ), which is high for a 900 mAh cell. Check your cell's limit; 2.4 kΩ gives about 500 mA.
+2. **Lower the charge current to 500 mA.** TP4056 boards usually ship set to 1 A (R<sub>prog</sub> 1.2 kΩ), which is high for a 900 mAh cell: the cell and board run hot and the cell ages faster. Replace R<sub>prog</sub> with 2.4 kΩ. On this type of board it is most likely `R3`, next to the TP4056 chip; with the cell and USB disconnected, check that it reads about 1.2 kΩ before removing it. Confirm the result with a USB current meter on a half-empty cell. Until then, stay with it while it charges and unplug it if the box gets too hot to keep your hand on.
 3. **Charge with the switch off.** The slider on the box enforces this: the port opens only when the switch is off.
 4. **Never put a regular AA battery in the holder.** The TP4056 would try to charge it.
 5. Insulate every joint, and **test before closing the box**. 880 nm light is invisible, so check with a phone's front camera.

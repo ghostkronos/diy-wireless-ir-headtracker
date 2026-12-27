@@ -63,11 +63,41 @@ LED katotları (3 adet)  ->  ortak  ->  taç kablosu (-)  ->  TP4056 OUT-
 
 - 56R ile LED başına yaklaşık 39–48 mA, toplam 118–145 mA; 900 mAh ile kabaca 6–7,5 saat.
   Daha uzun pil ömrü istersen 68R kullan (32–40 mA).
-- **Şarj akımı:** TP4056 kartları genellikle 1 A'e ayarlı gelir (Rprog 1.2 kΩ). 900 mAh pil
-  için bu yüksektir. Pilin izin verdiği akıma bak; 2.4 kΩ direnç akımı 500 mA'e indirir.
+- **Şarj akımı:** TP4056 kartları genellikle 1 A'e ayarlı gelir, 900 mAh pil için bu yüksektir.
+  Kartı takmadan önce [500 mA'e düşür](#şarj-akımını-düşürme).
 - Anahtarın kullanılacak uç bacağı alttakidir (port tarafı). Sürgü yukarıdayken LED yanıyorsa diğer uç
   bacağa al. IR ışığı telefonun ön kamerasıyla görebilirsin. Kapatmadan önce bunu mutlaka dene.
 - Bu yuvaya **normal AA pil takma**, TP4056 onu şarj etmeye çalışır.
+
+### Şarj akımını düşürme
+
+14500 pillerde yaygın değerler 0,5C normal, 1C en yüksek şarj akımıdır: 900 mAh için 450 ve 900 mA. 1 A bunun
+üstündedir; pil ve kart fazla ısınır, pil daha çabuk eskir. Satıcı pilin şarj sınırını yazmıyorsa **500 mA** hedefle.
+Karttaki koruma devresi bunu engellemez, çünkü 1 A onun için normal bir akımdır.
+
+Akımı karttaki küçük Rprog direnci belirler:
+
+| Rprog | Şarj akımı |
+|---|---|
+| 1.2 kΩ (genelde takılı gelen) | ~1000 mA |
+| 2 kΩ | ~580 mA |
+| **2.4 kΩ (önerilen)** | **~500 mA** |
+
+1. Pili yuvadan çıkar, USB'yi sök.
+2. Rprog'u bul. Bu projedeki kart tipinde büyük ihtimalle `R3`'tür: 8 bacaklı TP4056 çipinin yanında, `C4` ile `R4`
+   arasında. Yeri karttan karta değişebilir.
+3. Sökmeden önce multimetreyle ölç. **~1.2 kΩ** okumuyorsan yanlış dirence bakıyor olabilirsin, sökme.
+4. Direnci söküp yerine 2.4 kΩ tak. SMD bulamazsan bacaklı 1/4 W direnç de olur: bacaklarını kısa kes, aynı iki
+   pede lehimle ve yalıt.
+5. **USB akım ölçerle kontrol et.** Pil yarıya yakın boşken şarja tak; USB'den çekilen akım pile giden akımla
+   neredeyse aynıdır. Dolmaya yakın ölçersen düşük çıkar ve yanıltır.
+
+Lehimlerin veya yuvanın direncine güvenme: TP4056 sabit akım verir, fazladan direnç akımı güvenli biçimde
+sınırlamaz, yalnız o noktayı ısıtır.
+
+> [!WARNING]
+> **Akımı düşürene kadar** tacı kafandan çıkarıp yanmaz bir yüzeyde ve başındayken şarj et, yeşil ışık yanınca fişi çek.
+> Kutu elini üstünde tutamayacağın kadar ısınırsa hemen çek. Şişen, kokan, sızdıran veya ezilen pili bir daha kullanma.
 
 ## 3. PS3 Eye modifikasyonu
 
@@ -168,7 +198,8 @@ Düzen: kart altta yatık, pil üstünde, anahtar arkada. Önce kabloları lehim
 1. Sürgüyü ŞARJ konumuna al (LED kapalı), kapağı arkaya çekip çıkar, pili dışa doğru al.
 2. Yeni pili kapaktaki + / - yönünde tak. Ters takma: kart bozulabilir, pil tehlikeli biçimde ısınabilir.
 3. LED'ler yanmazsa Type-C'yi birkaç saniye takıp çıkar; koruma devresi uyanır.
-4. Pili ayrı şarj edeceksen yalnız 3.7 V Li-ion destekleyen alet kullan.
+4. Pili ayrı şarj edeceksen yalnız 3.7 V Li-ion (4.2 V'ta biten) ve 14500 destekleyen, akımı 500 mA veya altında olan
+   alet kullan.
 
 ### Sağ kol
 1. LED'i arkadaki cepten öne doğru it, flanşı dayanana kadar. Arkadan bir damla yapıştırıcı.

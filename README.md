@@ -182,7 +182,7 @@ I = (V<sub>pil</sub> − 1,5 V) / R. Pil ömrü 900 mAh için hesaplanmıştır.
 ### Güvenlik kuralları
 
 1. **Pil yuvada değilken lehimleyin.** Düz plaka artıdır (`B+`), yaylı taraf eksidir (`B-`). Ters bağlantı TP4056'yı yakar.
-2. **Şarj akımını kontrol edin.** TP4056 kartları genellikle 1 A'ya ayarlı gelir (R<sub>prog</sub> 1,2 kΩ). Bu, 900 mAh pil için yüksektir. Pilin izin verdiği akıma bakın; 2,4 kΩ direnç akımı yaklaşık 500 mA'ya indirir.
+2. **Şarj akımını 500 mA'ya düşürün.** TP4056 kartları genellikle 1 A'ya ayarlı gelir (R<sub>prog</sub> 1,2 kΩ). Bu, 900 mAh pil için yüksektir: pil ve kart fazla ısınır, pil çabuk eskir. R<sub>prog</sub> yerine 2,4 kΩ takın. Düşürene kadar şarjın başında durun ve kutu çok ısınırsa fişi çekin. **[Adım adım →](docs/build-guide.md#şarj-akımını-düşürme)**
 3. **Şarj ederken anahtar kapalı olsun.** Yük çekilirken kart şarjın bittiğini doğru algılayamaz. Kutudaki sürgü bunu mekanik olarak zorunlu kılar: port ancak anahtar kapanınca açılır.
 4. **Yuvaya normal AA pil takmayın.** TP4056 onu da şarj etmeye çalışır.
 5. Bütün ekleri makaronla kapatın.
