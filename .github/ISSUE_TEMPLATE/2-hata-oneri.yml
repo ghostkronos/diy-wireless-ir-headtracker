@@ -1,0 +1,17 @@
+name: Hata veya öneri / Error or suggestion
+description: Modelde, şemada ya da rehberde yanlış veya eksik bir şey gördüyseniz. / If something in the models, wiring or guides is wrong or missing.
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Nerede? / Where?
+      description: Parça adı, dosya veya başlık. / Part name, file or section.
+      placeholder: "sag_led_kolu.stl"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Açıklama / Details
+    validations:
+      required: true

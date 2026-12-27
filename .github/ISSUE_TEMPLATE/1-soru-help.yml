@@ -1,0 +1,34 @@
+name: Soru veya yardım / Question or help
+description: Yapım, lehim, kamera veya OpenTrack ayarında takıldıysanız. / If you are stuck on the build, the camera or OpenTrack.
+labels: ["question"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Konu / Topic
+      options:
+        - 3D baskı / 3D printing
+        - Elektronik / Electronics
+        - PS3 Eye modifikasyonu / PS3 Eye modification
+        - OpenTrack ayarları / OpenTrack settings
+        - Diğer / Other
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Ne oldu, ne bekliyordunuz? / What happened, and what did you expect?
+      description: Fotoğraf veya ekran görüntüsü çok işe yarar. / Photos or screenshots help a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Kurulumunuz / Your setup
+      description: Kullandığınız parçalar farklıysa yazın. / List any parts that differ from the guide.
+      placeholder: |
+        LED:
+        Direnç / Resistor:
+        PS3 Eye sürücüsü / driver:
+        OpenTrack sürümü / version:
+        Çözünürlük ve FPS / Resolution and FPS:

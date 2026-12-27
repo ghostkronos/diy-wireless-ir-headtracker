@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Montaj kılavuzu / Build guide (TR)
+    url: https://github.com/ghostkronos/diy-wireless-ir-headtracker/blob/main/docs/build-guide.md
+    about: Baskı, lehim, PS3 Eye modifikasyonu ve montaj adımları.
+  - name: OpenTrack ayar rehberi / Tuning guide
+    url: https://github.com/ghostkronos/diy-wireless-ir-headtracker/blob/main/docs/tuning-guide.en.md
+    about: Titreme, gecikme ve takip kopması için önce buraya bakın. / Check here first for jitter, lag or lost tracking.
