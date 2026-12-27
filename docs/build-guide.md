@@ -4,6 +4,10 @@
 
 Genel bakış, malzeme listesi ve OpenTrack ayarları README'dedir. LED ölçüleri: Top-Mid Y **43**, Z **27**; Mid-Bottom Y **62**, Z **74** mm.
 
+> [!WARNING]
+> Bu yapımda Li-ion pil, lehim ve zımpara var. Başlamadan önce [güvenlik kurallarını](../README.md#güvenlik-kuralları) ve
+> [sorumluluk reddini](../README.md#sorumluluk-reddi) oku. Yapım ve kullanım kendi sorumluluğundadır.
+
 Bu ölçülerin tutması için LED flanşını deliğin arkasına tam dayayın. Referans nokta, LED ucunun gövdeden çıkan kısmıdır. Orta LED'i üst yuva yaklaşık 55°, alt yuva yaklaşık 38° bakış açısında perdeler.
 
 ## 1. Baskı (0.4 mm nozul, 0.2 mm katman)

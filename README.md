@@ -89,10 +89,10 @@ Oyun içi test. Görsele tıklayınca YouTube'da açılır.
 | Kare hızı | 320×240 @ 150 FPS veya 640×480 @ 75 FPS | 120 FPS |
 | Pil ömrü | ~6–7,5 saat (hesap) | — |
 
-**İçindekiler:** [3D önizleme](#3d-önizleme) · [Test videosu](#test-videosu) · [Nasıl çalışır](#nasıl-çalışır) · [Malzemeler](#malzemeler) · [Optik](#optik-modifikasyonlar) · [Elektronik](#elektronik) · [3D parçalar](#3d-parçalar) · [OpenTrack](#opentrack-ayarları) · [Yardımcı videolar](#yardımcı-videolar) · [Sorun giderme](#sorun-giderme)
+**İçindekiler:** [3D önizleme](#3d-önizleme) · [Test videosu](#test-videosu) · [Nasıl çalışır](#nasıl-çalışır) · [Malzemeler](#malzemeler) · [Optik](#optik-modifikasyonlar) · [Elektronik](#elektronik) · [3D parçalar](#3d-parçalar) · [OpenTrack](#opentrack-ayarları) · [Yardımcı videolar](#yardımcı-videolar) · [Sorun giderme](#sorun-giderme) · [Sorumluluk reddi](#sorumluluk-reddi)
 
 > [!WARNING]
-> Projede Li-ion pil var. Yalnız koruma devreli (DW01A + 8205A) TP4056 kartı kullanın, pili ters takmayın ve ilk kullanımdan önce [güvenlik kurallarını](#güvenlik-kuralları) okuyun.
+> Projede Li-ion pil var. Yalnız koruma devreli (DW01A + 8205A) TP4056 kartı kullanın, pili ters takmayın ve ilk kullanımdan önce [güvenlik kurallarını](#güvenlik-kuralları) okuyun. Yapım ve kullanım sizin sorumluluğunuzdadır, bkz. [sorumluluk reddi](#sorumluluk-reddi).
 
 ## Nasıl çalışır
 
@@ -115,6 +115,7 @@ Gecikme değerleri tahminidir, ölçüm cihazıyla doğrulanmamıştır.
 | **TP4056 Type-C** | **DW01A + 8205A korumalı**, `B+ B- OUT+ OUT-` pedli | 1 | |
 | **IC205 mini sürgülü anahtar** | 180° düz bacaklı | 1 (+1 yedek) | |
 | **56 Ω 1/4 W direnç** | Her LED'e bir tane | 3 | |
+| **2,4 kΩ direnç** | [Şarj akımını 500 mA'ya düşürmek](docs/build-guide.md#şarj-akımını-düşürme) için; karttakiyle aynı boyda SMD veya 1/4 W bacaklı | 1 | — |
 | **Kablo ve makaron** | 26–28 AWG veya jumper kablo; 2 ve 2,5 mm makaron | 1 set | Elektronik toplamı ~419 TL |
 | **C-41 negatif film ucu** | Banyo edilmiş renkli filmin siyah ucu, **2 kat** | 1 şerit | 0–100 TL |
 | **3D baskı** | 7 parça, ~110 g PLA/PETG (fire dahil) | 1 set | ~100–120 TL (tahmini) |
@@ -122,7 +123,7 @@ Gecikme değerleri tahminidir, ölçüm cihazıyla doğrulanmamıştır.
 | **Toplam, yedeklerle** | 6 LED ve yedek anahtarla | | **~1.630–1.750 TL** |
 | **Toplam, yedeksiz** | Yalnız cihaza giren 3 LED | | **~1.375–1.495 TL** |
 
-Yedeksiz toplamda 6'lı LED paketinin yarısı (~256 TL) sayılmıştır. Yedek anahtar ve artan dirençler elektronik toplamının içindedir, ayrıca düşülmemiştir. LED'leri 3 adet alırsanız kargo yarıya inmeyeceği için biraz daha fazla tutabilir. Somun, sünger ve kablo bağı dahil değildir.
+Yedeksiz toplamda 6'lı LED paketinin yarısı (~256 TL) sayılmıştır. Yedek anahtar ve artan dirençler elektronik toplamının içindedir, ayrıca düşülmemiştir. LED'leri 3 adet alırsanız kargo yarıya inmeyeceği için biraz daha fazla tutabilir. 2,4 kΩ direnç, somun, sünger ve kablo bağı dahil değildir.
 
 3D baskı tutarı yalnız malzemedir: STL hacminden hesaplanan gram, kilosu 900–1.100 TL'lik PETG ile çarpılmıştır. Baskıyı bir servise yaptırırsanız işçilik eklenir ve daha fazla tutar.
 
@@ -331,6 +332,15 @@ Anlatımlar İngilizcedir. YouTube'da altyazıyı açıp **Ayarlar → Altyazıl
 │   └── build-photos/
 └── opentrack-profiles/
 ```
+
+## Sorumluluk reddi
+
+Bu, kişisel bir hobi projesidir. Ticari bir ürün değildir, güvenlik testinden veya sertifikasyondan geçmemiştir. Dosyalar ve rehberler **olduğu gibi**, hiçbir garanti verilmeden paylaşılır.
+
+- **Riskler:** Li-ion pil yanlış bağlanır, zarar görür veya yanlış şarj edilirse yangın çıkarabilir ya da patlayabilir. Lehimleme, zımparalama ve kamerayı sökme de yaralanmaya veya cihazların bozulmasına yol açabilir.
+- **Sorumluluk:** Projeyi yapmak, değiştirmek ve kullanmak kendi sorumluluğunuzdadır. Yürürlükteki hukukun izin verdiği ölçüde, proje sahibi oluşabilecek yaralanma, yangın, maddi hasar veya veri kaybından sorumlu tutulamaz.
+- **Değerler:** Akım, pil ömrü, ağırlık ve gecikme değerlerinin bir kısmı hesap veya tahmindir. Kendi parçalarınızın veri sayfasını esas alın ve ölçerek doğrulayın.
+- **Emin değilseniz** Li-ion pil ve lehim konusunda deneyimli birinden yardım alın. Çocuklar yetişkin gözetimi olmadan yapmamalı ve şarj etmemelidir.
 
 ## Lisans
 

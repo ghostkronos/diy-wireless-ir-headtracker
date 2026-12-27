@@ -90,7 +90,7 @@ In-game test. Click the image to watch on YouTube.
 | Battery life | ~6–7.5 h (calculated) | — |
 
 > [!WARNING]
-> This project contains a Li-ion cell. Use only a TP4056 board with protection (DW01A + 8205A), never insert the cell backwards, and read the [safety rules](#safety-rules) first.
+> This project contains a Li-ion cell. Use only a TP4056 board with protection (DW01A + 8205A), never insert the cell backwards, and read the [safety rules](#safety-rules) first. You build and use it at your own risk, see the [disclaimer](#disclaimer).
 
 ## How it works
 
@@ -112,6 +112,7 @@ Latency figures are estimates and have not been measured with instruments.
 | TP4056 USB-C board | **With DW01A + 8205A**, `B+ B- OUT+ OUT-` pads | 1 |
 | IC205 mini slide switch | Straight 180° pins | 1 |
 | 56 Ω 1/4 W resistor | One per LED | 3 |
+| 2.4 kΩ resistor | [Lowers the charge current to 500 mA](#safety-rules); SMD in the same size as the one on the board, or 1/4 W leaded | 1 |
 | Wire and heat-shrink | 26–28 AWG or jumper wire | 1 set |
 | Developed C-41 negative film leader | The black end, **2 layers** | 1 strip |
 | Printing and hardware | PLA/PETG, 1/4"-20 hex nut, 2.5 mm foam tape, 4 zip ties | 1 set |
@@ -265,6 +266,15 @@ Videos by other creators for the harder steps.
 | Cockpit shifts or jumps when you turn | Check the LED dimensions (43 / 27 / 62 / 74) and repeat Model Position → Calibrate. |
 | Tracking drops at large angles | Check that the LED ends are flat and frosted, move the camera slightly **right** of centre, and lower the threshold by 15–20. |
 | LEDs do not light | Check with a phone's front camera first, then LED polarity (long leg +), switch pins and parallel wiring. After a cell swap, plug in USB-C for a few seconds to wake the protection circuit. |
+
+## Disclaimer
+
+This is a personal hobby project. It is not a commercial product and has not been safety tested or certified. The files and guides are shared **as is**, without warranty of any kind.
+
+- **Risks:** a Li-ion cell can catch fire or explode if it is wired incorrectly, damaged or charged incorrectly. Soldering, sanding and opening the camera can also cause injury or damage your equipment.
+- **Liability:** you build, modify and use this project at your own risk. To the extent permitted by applicable law, the project owner is not liable for any injury, fire, property damage or data loss.
+- **Figures:** some current, battery life, weight and latency values are calculated or estimated. Go by the datasheets of your own parts and verify by measuring.
+- **If you are unsure,** get help from someone experienced with Li-ion cells and soldering. Children should not build or charge it without adult supervision.
 
 ## License
 
